@@ -2,7 +2,7 @@
 Train all baselines under the strict protocol and write:
   results/baselines_per_timestep.csv  (model, seed, policy, thr, split, timestep, metrics)
   results/baselines_summary.csv       (pooled test metrics, mean/std over seeds)
-Each model is scored with two threshold policies: val_f1 (tuned on val) and fixed_0.5.
+Each model is scored with two threshold policies: val_f1 (tuned on val) and fixed 0.3/0.4/0.5.
 
     python experiments/run_baselines.py                      # all models, 5 seeds
     python experiments/run_baselines.py --models rf_all xgb_all --seeds 42
@@ -16,7 +16,7 @@ import pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import baselines
-from evaluate import per_timestep, pick_threshold, summarize
+from evaluate import FIXED_THRESHOLDS, per_timestep, pick_threshold, summarize
 from protocol import build_protocol, set_seed
 
 ALL_MODELS = baselines.SKLEARN_MODELS + baselines.GNN_MODELS
@@ -55,7 +55,7 @@ def main():
                 y_val=y["val"], p_val=probs["val"], t_val=ts["val"],
                 y_test=y["test"], p_test=probs["test"], t_test=ts["test"])
             thr_val = pick_threshold(y["val"], probs["val"])
-            for policy, thr in (("val_f1", thr_val), ("fixed_0.5", 0.5)):
+            for policy, thr in [("val_f1", thr_val)] + [(f"fixed_{t}", t) for t in FIXED_THRESHOLDS]:
                 for s in ("val", "test"):
                     df = per_timestep(y[s], probs[s], ts[s], thr)
                     df.insert(0, "split", s)

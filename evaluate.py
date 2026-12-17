@@ -10,6 +10,7 @@ import pandas as pd
 from sklearn.metrics import average_precision_score
 
 THRESHOLD_GRID = np.linspace(0.05, 0.95, 91)
+FIXED_THRESHOLDS = (0.3, 0.4, 0.5)
 
 
 def metrics(y, prob, thr):
