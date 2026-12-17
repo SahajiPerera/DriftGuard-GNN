@@ -1,30 +1,31 @@
-# DriftGuard-GNN
+# DriftGuard-GNN: Drift-Gated Edge-Reliability Reweighting for Graph Neural Networks Under Concept Drift in Streaming Graphs
 
-Drift-triggered edge-reliability reweighting for GNN-based Bitcoin fraud
-detection under leakage-free evaluation (SE4012).
+Edge reliability is re-estimated, and the decision threshold corrected, only
+when a drift gate fires (SE4012).
+
+## Applications
+| Application | Dataset | Task | Status |
+|-------------|---------|------|--------|
+| Bitcoin fraud detection | Elliptic | illicit vs licit transaction classification | baselines done |
+| Flight delay | BTS On-Time Performance | high-delay airport classification | data downloaded |
+
+## Status
+- Done: leak-free protocol, RF/XGBoost/GCN/GraphSAGE/GAT baselines on Elliptic,
+  MMD and BBSE label-prior signals
+- Not yet done: other gate signals, oracle gate, edge-reliability module,
+  EM prior estimate, threshold correction, BTS pipeline, ablations,
+  significance tests
+
+Neither MMD nor BBSE detected the performance collapse at t=43.
 
 ## Data
-Download the Elliptic dataset and place these files in `data/` (not committed):
+Data is not committed.
+
+**Elliptic:** place these files in `data/`:
 - `elliptic_txs_features.csv`
 - `elliptic_txs_classes.csv`
 - `elliptic_txs_edgelist.csv`
 
-## Protocol (`protocol.py`)
-| Split | Timesteps | Use |
-|-------|-----------|-----|
-| fit   | 1-28      | model training |
-| val   | 29-34     | threshold selection / early stopping |
-| test  | 35-49     | final evaluation only |
-
-Each split has its own graph. The scaler is fit on the fit split only.
-`check_no_leakage()` runs automatically inside `build_protocol()`.
-
-## Quick check
-    python experiments/check_protocol.py
-
-## Layout
-- `protocol.py` - strict leak-free splits + seed helper
-- `drift/` - MMD and label-prior drift detectors
-- `recal/` - edge-trust re-fit and Bayes threshold correction
-- `experiments/` - baselines, DriftGuard, ablations, label-lag
-- `results/`, `checkpoints/` - outputs
+**BTS:** Reporting Carrier On-Time Performance (1987-present), 2018-2021,
+from https://transtats.bts.gov. Airports are nodes and routes are edges.
+Train on 2018-2019, test on 2020 onward.
