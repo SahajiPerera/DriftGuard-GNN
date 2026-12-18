@@ -24,8 +24,8 @@ else:
 p = r.pivot(index="timestep", columns="setting", values=a.metric)
 n = r.drop_duplicates("timestep").set_index("timestep")["n_illicit"]
 
-df = pd.DataFrame({"n_illicit": n, "static": p["static"], "update": p[a.lag]})
-df["gain"] = df.update - df.static
+df = pd.DataFrame({"n_illicit": n, "static": p["static"], "upd": p[a.lag]})
+df["gain"] = df["upd"] - df["static"]
 df["usable"] = df.n_illicit >= a.min_illicit        # skip timesteps with too few illicit nodes
 df["oracle"] = (df.gain > a.margin) & df.usable
 df = df.reset_index()
