@@ -1,0 +1,7 @@
+signal,fires_usable,oracle_fires,TP,FP,FN,precision,recall
+mmd,0,4,0,0,4,0.0,0.0
+label_prior,0,4,0,0,4,0.0,0.0
+entropy,0,4,0,0,4,0.0,0.0
+sliding,1,4,0,1,4,0.0,0.0
+adwin,0,4,0,0,4,0.0,0.0
+edge_sim,10,4,4,6,0,0.4,1.0
