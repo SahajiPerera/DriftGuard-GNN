@@ -1,0 +1,27 @@
+bts: nodes=10826 edges=235384 fit<=t18 val<=t24 test t25-48 lag=1
+r_dev: [0.71 0.69 0.7  0.66 0.67 0.64 0.68 0.67 0.68 0.77]
+seed 42: tau=0.68 pi_ref=0.197
+  done retrain_plain
+  done retrain_rw
+                           auprc     f1  precision  recall  flagged
+window      setting                                                
+2020JanFeb  retrain_plain  0.104  0.000        NaN   0.000      0.0
+            retrain_rw     0.104  0.000        NaN   0.000      0.0
+            rw_only        0.106  0.045      0.500   0.024      2.0
+            static         0.104  0.045      0.500   0.024      2.0
+            static_prior   0.104  0.045      0.500   0.024      2.0
+2020Jul-Dec retrain_plain  0.004  0.000        NaN   0.000      0.0
+            retrain_rw     0.003  0.000        NaN   0.000      0.0
+            rw_only        0.003  0.000        NaN   0.000      0.0
+            static         0.003  0.000        NaN   0.000      0.0
+            static_prior   0.003  0.000        NaN   0.000      0.0
+2020Mar-Jun retrain_plain  0.559  0.022      0.011   0.667    177.0
+            retrain_rw     0.670  0.022      0.011   0.667    177.0
+            rw_only        0.013  0.000        NaN   0.000      0.0
+            static         0.013  0.000        NaN   0.000      0.0
+            static_prior   0.011  0.000        NaN   0.000      0.0
+2021        retrain_plain  0.512  0.485      0.501   0.470    561.0
+            retrain_rw     0.513  0.456      0.446   0.467    626.0
+            rw_only        0.479  0.452      0.444   0.460    619.0
+            static         0.476  0.447      0.434   0.462    636.0
+            static_prior   0.476  0.429      0.393   0.472    717.0

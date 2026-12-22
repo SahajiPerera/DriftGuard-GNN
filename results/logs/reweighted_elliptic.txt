@@ -1,0 +1,32 @@
+[leakage check] passed. Edges crossing splits (dropped): 0
+fit: nodes=116529, edges=135682, labelled=25207, illicit rate=0.1008
+val: nodes=19736, edges=21161, labelled=4687, illicit rate=0.1963
+test: nodes=67504, edges=77512, labelled=16670, illicit rate=0.0650
+elliptic: nodes=203769 edges=468710 fit<=t28 val<=t34 test t35-49
+r_dev per bin: [0.5  0.5  1.   0.99 0.96 0.92 0.94 0.96 0.99 1.  ]  edges per bin: [   0   10   79  353 2377 6177 3742 2607 1983 1912]
+  seed 42: best val AUPRC 0.937
+seed 42: tau=0.73 oracle fires at [] gated fires at [37, 40, 44, 45, 46, 47, 48, 49]
+  seed 123: best val AUPRC 0.925
+seed 123: tau=0.78 oracle fires at [] gated fires at [37, 40, 44, 45, 46, 47, 48, 49]
+  seed 2024: best val AUPRC 0.936
+seed 2024: tau=0.79 oracle fires at [] gated fires at [37, 40, 44, 45, 46, 47, 48, 49]
+                      auprc            f1       
+                       mean    std   mean    std
+setting       window                            
+always        t35_42  0.644  0.004  0.593  0.018
+              t35_49  0.494  0.015  0.496  0.017
+              t43_49  0.031  0.003  0.007  0.001
+gated_lagperf t35_42  0.644  0.004  0.593  0.016
+              t35_49  0.494  0.015  0.495  0.016
+              t43_49  0.031  0.003  0.007  0.001
+oracle        t35_42  0.644  0.004  0.593  0.019
+              t35_49  0.494  0.015  0.495  0.020
+              t43_49  0.031  0.003  0.007  0.001
+periodic      t35_42  0.645  0.004  0.594  0.017
+              t35_49  0.494  0.015  0.497  0.017
+              t43_49  0.031  0.003  0.007  0.001
+static        t35_42  0.644  0.004  0.593  0.019
+              t35_49  0.494  0.015  0.495  0.020
+              t43_49  0.031  0.003  0.007  0.001
+
+updates per setting: {'always': 15.0, 'gated_lagperf': 8.0, 'oracle': 0.0, 'periodic': 3.0, 'static': 0.0}

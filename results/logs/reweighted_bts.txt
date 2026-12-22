@@ -1,0 +1,33 @@
+bts: nodes=10826 edges=235384 fit<=t18 val<=t24 test t25-48
+r_dev per bin: [0.71 0.69 0.7  0.66 0.67 0.64 0.68 0.67 0.68 0.77]  edges per bin: [  800  3236  4204  5180  5130  5054  6298  8892 15200 32694]
+  seed 42: best val AUPRC 0.421
+seed 42: tau=0.71 oracle fires at [] gated fires at [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  seed 123: best val AUPRC 0.430
+seed 123: tau=0.71 oracle fires at [] gated fires at [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  seed 2024: best val AUPRC 0.436
+seed 2024: tau=0.70 oracle fires at [] gated fires at [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+                           auprc            f1       
+                            mean    std   mean    std
+setting       window                                 
+always        2020JanFeb   0.110  0.008  0.045  0.001
+              2020Jul-Dec  0.002  0.000  0.000  0.000
+              2020Mar-Jun  0.045  0.028  0.000  0.000
+              2021         0.503  0.017  0.453  0.007
+gated_lagperf 2020JanFeb   0.111  0.008  0.044  0.000
+              2020Jul-Dec  0.002  0.000  0.000  0.000
+              2020Mar-Jun  0.045  0.028  0.000  0.000
+              2021         0.503  0.017  0.451  0.007
+oracle        2020JanFeb   0.111  0.008  0.044  0.000
+              2020Jul-Dec  0.003  0.000  0.000  0.000
+              2020Mar-Jun  0.041  0.026  0.000  0.000
+              2021         0.508  0.016  0.453  0.008
+periodic      2020JanFeb   0.110  0.008  0.045  0.001
+              2020Jul-Dec  0.002  0.000  0.000  0.000
+              2020Mar-Jun  0.043  0.026  0.000  0.000
+              2021         0.496  0.021  0.453  0.007
+static        2020JanFeb   0.111  0.008  0.044  0.000
+              2020Jul-Dec  0.003  0.000  0.000  0.000
+              2020Mar-Jun  0.041  0.026  0.000  0.000
+              2021         0.508  0.016  0.453  0.008
+
+updates per setting: {'always': 24.0, 'gated_lagperf': 16.0, 'oracle': 0.0, 'periodic': 5.0, 'static': 0.0}

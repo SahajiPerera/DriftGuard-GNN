@@ -1,0 +1,26 @@
+[leakage check] passed. Edges crossing splits (dropped): 0
+fit: nodes=116529, edges=135682, labelled=25207, illicit rate=0.1008
+val: nodes=19736, edges=21161, labelled=4687, illicit rate=0.1963
+test: nodes=67504, edges=77512, labelled=16670, illicit rate=0.0650
+elliptic: nodes=203769 edges=468710 fit<=t28 val<=t34 test t35-49 lag=1
+r_dev: [0.5  0.5  1.   0.99 0.96 0.92 0.94 0.96 0.99 1.  ]
+seed 42: tau=0.71 pi_ref=0.196
+  done retrain_plain
+  done retrain_rw
+                      auprc     f1  precision  recall  flagged
+window setting                                                
+t35_42 retrain_plain  0.767  0.706      0.827   0.616    681.0
+       retrain_rw     0.765  0.710      0.829   0.621    685.0
+       rw_only        0.564  0.516      0.567   0.474    763.0
+       static         0.572  0.526      0.583   0.478    749.0
+       static_prior   0.551  0.463      0.697   0.347    455.0
+t35_49 retrain_plain  0.648  0.613      0.746   0.521    756.0
+       retrain_rw     0.645  0.618      0.750   0.525    759.0
+       rw_only        0.432  0.433      0.472   0.401    920.0
+       static         0.445  0.447      0.499   0.404    878.0
+       static_prior   0.471  0.411      0.692   0.293    458.0
+t43_49 retrain_plain  0.056  0.008      0.013   0.006     75.0
+       retrain_rw     0.056  0.008      0.014   0.006     74.0
+       rw_only        0.030  0.006      0.006   0.006    157.0
+       static         0.032  0.007      0.008   0.006    129.0
+       static_prior   0.034  0.000      0.000   0.000      3.0

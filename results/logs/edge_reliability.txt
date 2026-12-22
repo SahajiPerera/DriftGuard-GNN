@@ -1,0 +1,33 @@
+[leakage check] passed. Edges crossing splits (dropped): 0
+fit: nodes=116529, edges=135682, labelled=25207, illicit rate=0.1008
+val: nodes=19736, edges=21161, labelled=4687, illicit rate=0.1963
+test: nodes=67504, edges=77512, labelled=16670, illicit rate=0.0650
+window  dev t1-34  t35-42  t43-49
+bin                              
+0             NaN     NaN     NaN
+1           1.000     NaN     NaN
+2           1.000     NaN     NaN
+3           0.986   0.800   1.000
+4           0.963   0.950   1.000
+5           0.920   0.953   0.970
+6           0.930   0.923   0.960
+7           0.948   0.948   0.985
+8           0.981   0.961   0.999
+9           0.999   0.992   1.000
+
+window  dev t1-34  t35-42  t43-49
+bin                              
+0               0       0       0
+1              10       0       0
+2              82       0       0
+3             361      10       1
+4            2477      40      18
+5            7292    2165    1425
+6            4542    1891    1440
+7            3103    1263    1208
+8            2464    1002     856
+9            2567    1581     826
+
+dev t1-34: labelled edges=22898  overall homophily=0.947  illicit-illicit share=0.0366
+t35-42: labelled edges=7952  overall homophily=0.954  illicit-illicit share=0.0162
+t43-49: labelled edges=5774  overall homophily=0.979  illicit-illicit share=0.0052
