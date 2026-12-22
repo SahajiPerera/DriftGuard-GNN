@@ -1,9 +1,7 @@
 import numpy as np
 
-
 def correct(p, pi_new, pi_ref, eps=1e-6):
     """Apply Bayes prior-shift correction to predicted probabilities.
-
     Adjusts predicted probabilities based on the difference
     between the new class prior and the reference class prior.
     """
