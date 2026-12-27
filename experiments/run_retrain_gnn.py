@@ -22,6 +22,8 @@ ap.add_argument("--lag", type=int, default=1)
 ap.add_argument("--window", type=int, default=5)
 ap.add_argument("--n_min", type=int, default=30)
 ap.add_argument("--base_epochs", type=int, default=200)
+ap.add_argument("--base_all", action="store_true",
+                help="train the base on fit+val (t<=val_max), fixed epochs, threshold 0.5")
 ap.add_argument("--ft_epochs", type=int, default=60)
 ap.add_argument("--ft_lr", type=float, default=0.005)
 ap.add_argument("--min_pos", type=int, default=20)
@@ -64,7 +66,7 @@ def est(t, L_, window, prev=None):
                       t, L_, window, N_BINS, a.n_min, prev=prev)[0]
 
 
-r_dev = est(fit_max + 1, 1, 10**6)
+r_dev = est((val_max if a.base_all else fit_max) + 1, 1, 10**6)
 print("r_dev:", np.round(r_dev, 2))
 
 dev = "cuda" if torch.cuda.is_available() else "cpu"
@@ -104,6 +106,8 @@ def train(model, w_np, mask_np, epochs, lr, val_np=None):
 def make_base(seed, w_np):
     torch.manual_seed(seed)
     np.random.seed(seed)
+    if a.base_all:
+        return train(RWGNN(X.size(1)).to(dev), w_np, lab & (ts <= val_max), a.base_epochs, 0.01, None)
     return train(RWGNN(X.size(1)).to(dev), w_np, fit_m, a.base_epochs, 0.01, val_m)
 
 
@@ -120,7 +124,7 @@ for seed in a.seeds:
     w_dev = r_dev[bins].astype(np.float32)
     base_plain, base_rw = make_base(seed, ONES), make_base(seed, w_dev)
     p_plain = predict(base_plain, X, EI, ONES)
-    tau = pick_threshold(y[val_m], p_plain[val_m])
+    tau = 0.5 if a.base_all else pick_threshold(y[val_m], p_plain[val_m])
     pi_ref = float(y[val_m].mean())
     print(f"seed {seed}: tau={tau:.2f} pi_ref={pi_ref:.3f}", flush=True)
 
@@ -168,6 +172,6 @@ for seed in a.seeds:
 
 df = pd.DataFrame(rows)
 os.makedirs(a.out, exist_ok=True)
-df.to_csv(os.path.join(a.out, f"retrain_gnn_{a.dataset}.csv"), index=False)
+df.to_csv(os.path.join(a.out, f"retrain_gnn_{a.dataset}{'_baseall' if a.base_all else ''}.csv"), index=False)
 g = df.groupby(["window", "setting"])[["auprc", "f1", "precision", "recall", "flagged"]].mean().round(3)
 print(g.to_string())
