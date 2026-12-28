@@ -1,0 +1,94 @@
+McNemar (exact) at threshold 0.5, per seed. 'illicit' = illicit nodes only (recall).
+Nodes within a timestep are not independent, so treat p-values as indicative.
+seed 123 t35_42 all     gated    vs always   A-only=   10 B-only=   11 p=1
+seed 123 t35_42 all     gated    vs static   A-only=    0 B-only=    0 p=1
+seed 123 t35_42 all     always   vs static   A-only=   11 B-only=   10 p=1
+seed 123 t35_42 all     oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 123 t35_42 all     periodic vs gated    A-only=    9 B-only=    6 p=0.6072
+seed 123 t35_42 illicit gated    vs always   A-only=    8 B-only=    2 p=0.1094
+seed 123 t35_42 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 123 t35_42 illicit always   vs static   A-only=    2 B-only=    8 p=0.1094
+seed 123 t35_42 illicit oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 123 t35_42 illicit periodic vs gated    A-only=    3 B-only=    6 p=0.5078
+seed 123 t43_49 all     gated    vs always   A-only=    0 B-only=    4 p=0.125
+seed 123 t43_49 all     gated    vs static   A-only=   10 B-only=    0 p=0.001953
+seed 123 t43_49 all     always   vs static   A-only=   14 B-only=    0 p=0.0001221
+seed 123 t43_49 all     oracle   vs gated    A-only=    4 B-only=    0 p=0.125
+seed 123 t43_49 all     periodic vs gated    A-only=    1 B-only=    1 p=1
+seed 123 t43_49 illicit gated    vs always   A-only=    0 B-only=    3 p=0.25
+seed 123 t43_49 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 123 t43_49 illicit always   vs static   A-only=    3 B-only=    0 p=0.25
+seed 123 t43_49 illicit oracle   vs gated    A-only=    3 B-only=    0 p=0.25
+seed 123 t43_49 illicit periodic vs gated    A-only=    0 B-only=    0 p=1
+seed 2024 t35_42 all     gated    vs always   A-only=    8 B-only=   14 p=0.2863
+seed 2024 t35_42 all     gated    vs static   A-only=    0 B-only=    0 p=1
+seed 2024 t35_42 all     always   vs static   A-only=   14 B-only=    8 p=0.2863
+seed 2024 t35_42 all     oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 2024 t35_42 all     periodic vs gated    A-only=    9 B-only=    4 p=0.2668
+seed 2024 t35_42 illicit gated    vs always   A-only=    7 B-only=    2 p=0.1797
+seed 2024 t35_42 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 2024 t35_42 illicit always   vs static   A-only=    2 B-only=    7 p=0.1797
+seed 2024 t35_42 illicit oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 2024 t35_42 illicit periodic vs gated    A-only=    1 B-only=    3 p=0.625
+seed 2024 t43_49 all     gated    vs always   A-only=    0 B-only=   13 p=0.0002441
+seed 2024 t43_49 all     gated    vs static   A-only=   18 B-only=    0 p=7.629e-06
+seed 2024 t43_49 all     always   vs static   A-only=   31 B-only=    0 p=9.313e-10
+seed 2024 t43_49 all     oracle   vs gated    A-only=   13 B-only=    1 p=0.001831
+seed 2024 t43_49 all     periodic vs gated    A-only=    2 B-only=    1 p=1
+seed 2024 t43_49 illicit gated    vs always   A-only=    0 B-only=   11 p=0.0009766
+seed 2024 t43_49 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 2024 t43_49 illicit always   vs static   A-only=   11 B-only=    0 p=0.0009766
+seed 2024 t43_49 illicit oracle   vs gated    A-only=   11 B-only=    0 p=0.0009766
+seed 2024 t43_49 illicit periodic vs gated    A-only=    0 B-only=    0 p=1
+seed 42 t35_42 all     gated    vs always   A-only=    8 B-only=   11 p=0.6476
+seed 42 t35_42 all     gated    vs static   A-only=    0 B-only=    0 p=1
+seed 42 t35_42 all     always   vs static   A-only=   11 B-only=    8 p=0.6476
+seed 42 t35_42 all     oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 42 t35_42 all     periodic vs gated    A-only=    8 B-only=    6 p=0.7905
+seed 42 t35_42 illicit gated    vs always   A-only=    6 B-only=    3 p=0.5078
+seed 42 t35_42 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 42 t35_42 illicit always   vs static   A-only=    3 B-only=    6 p=0.5078
+seed 42 t35_42 illicit oracle   vs gated    A-only=    0 B-only=    0 p=1
+seed 42 t35_42 illicit periodic vs gated    A-only=    2 B-only=    5 p=0.4531
+seed 42 t43_49 all     gated    vs always   A-only=    0 B-only=   15 p=6.104e-05
+seed 42 t43_49 all     gated    vs static   A-only=    9 B-only=    0 p=0.003906
+seed 42 t43_49 all     always   vs static   A-only=   24 B-only=    0 p=1.192e-07
+seed 42 t43_49 all     oracle   vs gated    A-only=   15 B-only=    1 p=0.0005188
+seed 42 t43_49 all     periodic vs gated    A-only=    1 B-only=    4 p=0.375
+seed 42 t43_49 illicit gated    vs always   A-only=    0 B-only=   14 p=0.0001221
+seed 42 t43_49 illicit gated    vs static   A-only=    0 B-only=    0 p=1
+seed 42 t43_49 illicit always   vs static   A-only=   14 B-only=    0 p=0.0001221
+seed 42 t43_49 illicit oracle   vs gated    A-only=   14 B-only=    0 p=0.0001221
+seed 42 t43_49 illicit periodic vs gated    A-only=    0 B-only=    0 p=1
+
+Welch t-test and Cohen's d across seeds (3 seeds: indicative only)
+t35_42 auprc   gated    vs always   diff=-0.011 t=-12.01 p=0.000538 d=-9.81
+t35_42 auprc   gated    vs static   diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 auprc   always   vs static   diff=+0.011 t=12.01 p=0.000538 d=9.81
+t35_42 auprc   oracle   vs gated    diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 auprc   periodic vs gated    diff=+0.003 t=5.59 p=0.00654 d=4.57
+t35_42 f1_val  gated    vs always   diff=-0.006 t=-1.63 p=0.205 d=-1.33
+t35_42 f1_val  gated    vs static   diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 f1_val  always   vs static   diff=+0.006 t=1.63 p=0.205 d=1.33
+t35_42 f1_val  oracle   vs gated    diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 f1_val  periodic vs gated    diff=+0.003 t=0.86 p=0.46 d=0.70
+t35_42 f1_0.5  gated    vs always   diff=-0.001 t=-1.58 p=0.253 d=-1.29
+t35_42 f1_0.5  gated    vs static   diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 f1_0.5  always   vs static   diff=+0.001 t=1.58 p=0.253 d=1.29
+t35_42 f1_0.5  oracle   vs gated    diff=+0.000 t=0.00 p=1 d=0.00
+t35_42 f1_0.5  periodic vs gated    diff=+0.002 t=1.49 p=0.217 d=1.22
+t43_49 auprc   gated    vs always   diff=-0.221 t=-11.39 p=0.00034 d=-9.30
+t43_49 auprc   gated    vs static   diff=+0.207 t=15.25 p=0.00381 d=12.45
+t43_49 auprc   always   vs static   diff=+0.428 t=30.65 p=0.000921 d=25.02
+t43_49 auprc   oracle   vs gated    diff=+0.189 t=10.46 p=0.000506 d=8.54
+t43_49 auprc   periodic vs gated    diff=-0.158 t=-11.52 p=0.00588 d=-9.41
+t43_49 f1_val  gated    vs always   diff=-0.201 t=-10.79 p=0.00721 d=-8.81
+t43_49 f1_val  gated    vs static   diff=+0.009 t=2.72 p=0.0663 d=2.22
+t43_49 f1_val  always   vs static   diff=+0.210 t=11.35 p=0.00723 d=9.27
+t43_49 f1_val  oracle   vs gated    diff=+0.201 t=10.99 p=0.00689 d=8.97
+t43_49 f1_val  periodic vs gated    diff=-0.003 t=-1.16 p=0.365 d=-0.95
+t43_49 f1_0.5  gated    vs always   diff=-0.098 t=-2.91 p=0.1 d=-2.38
+t43_49 f1_0.5  gated    vs static   diff=+0.002 t=3.85 p=0.0544 d=3.14
+t43_49 f1_0.5  always   vs static   diff=+0.100 t=2.98 p=0.0966 d=2.43
+t43_49 f1_0.5  oracle   vs gated    diff=+0.097 t=2.92 p=0.0999 d=2.39
+t43_49 f1_0.5  periodic vs gated    diff=-0.000 t=-0.76 p=0.492 d=-0.62
